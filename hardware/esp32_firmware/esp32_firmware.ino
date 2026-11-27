@@ -1,6 +1,6 @@
 /*
  * =====================================================================================
- * PROJECT: AURA // NYMPH - Wearable Biometric Ingestion Firmware
+ * PROJECT: SELENE - Wearable Biometric Ingestion Firmware
  * TARGET: ESP32 DevKit V1 (30-pin) / ESP32-C3
  * SENSORS: MAX30102 (PPG), MAX30205 (Medical Temp), MPU-6050 (Motion), SSD1306 (OLED)
  * COMMUNICATION: Bluetooth Low Energy 5.0 (Standard BLE GATT)
@@ -104,7 +104,7 @@ void updateDisplay() {
     // Header
     display.setTextSize(1);
     display.setCursor(0, 0);
-    display.print("AURA//NYMPH ");
+    display.print("SELENE ");
     if (deviceConnected) {
         display.print("[BLE: SYNC]");
     } else {
@@ -147,7 +147,7 @@ void setup() {
     Serial.begin(115200);
     delay(500);
     Serial.println("\n=======================================================");
-    Serial.println("  AURA // NYMPH - Wearable Hardware Initializing...");
+    Serial.println("  SELENE - Wearable Hardware Initializing...");
     Serial.println("=======================================================");
 
     pinMode(VIBRATION_PIN, OUTPUT);
@@ -165,7 +165,7 @@ void setup() {
         display.setCursor(10, 25);
         display.setTextSize(1);
         display.setTextColor(SSD1306_WHITE);
-        display.print("AURA//NYMPH Booting...");
+        display.print("SELENE Booting...");
         display.display();
     }
 
@@ -189,7 +189,7 @@ void setup() {
     }
 
     // 4. Bluetooth Low Energy (BLE 5.0) Stack Setup
-    BLEDevice::init("AURA-Biometrics");
+    BLEDevice::init("SELENE-Biometrics");
     pServer = BLEDevice::createServer();
     pServer->setCallbacks(new MyServerCallbacks());
 
@@ -219,7 +219,7 @@ void setup() {
     pAdvertising->setMinPreferred(0x06);
     BLEDevice::startAdvertising();
 
-    Serial.println("[OK] BLE Server Broadcasting as 'AURA-Biometrics'");
+    Serial.println("[OK] BLE Server Broadcasting as 'SELENE-Biometrics'");
     Serial.println("=======================================================\n");
 }
 

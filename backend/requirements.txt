@@ -17,3 +17,5 @@ pyjwt
 passlib
 bcrypt
 python-multipart
+pyserial
+reportlab

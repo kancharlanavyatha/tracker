@@ -20,7 +20,7 @@ from datetime import datetime, timezone
 # Target User IDs (Primary: Keerthana, Fallback: Demo)
 PRIMARY_USER_ID = "62ca3bc3-b1b6-446a-9e25-cbf86ddd136e"
 DEMO_USER_ID = "733f4f07-4051-4ff1-98c3-f4e41351c528"
-DEFAULT_URL = "http://127.0.0.1:8000/api/v1/wearable-sync"
+DEFAULT_URL = os.environ.get("SELENE_API_URL", "http://127.0.0.1:8000/api/v1/wearable-sync")
 DB_PATH = os.path.join(os.path.dirname(__file__), "..", "backend", "menstrual_health.db")
 
 
@@ -131,9 +131,9 @@ def run_serial_listener(port: str = None, baud: int = 115200):
             sys.exit(1)
 
     print(f"============================================================")
-    print(f"  AURA / Wearable Monitor Live Bridge Started")
+    print(f"  SELENE Wearable Monitor Live Bridge Started")
     print(f"  Connected Port: {port} @ {baud} Baud")
-    print(f"  Target Website: http://localhost:8000 (Biometrics Tab)")
+    print(f"  Target Backend: {DEFAULT_URL}")
     print(f"============================================================")
     print("Listening for readings from hardware... (Press Ctrl+C to stop)\n")
 
@@ -222,23 +222,48 @@ def run_live_simulation():
 
 
 if __name__ == "__main__":
-    if len(sys.argv) > 1 and sys.argv[1] in ["--live-test", "--simulate", "--demo"]:
+    import argparse
+
+    parser = argparse.ArgumentParser(description="SELENE Wearable Hardware-to-Cloud Bridge")
+    parser.add_argument("positional_port", nargs="?", help="Optional serial COM port (e.g., COM3, /dev/ttyUSB0)")
+    parser.add_argument("--port", "-p", dest="port", help="Serial COM port for ESP32")
+    parser.add_argument("--url", "-u", dest="url", default=DEFAULT_URL, help="Backend URL (local or deployed HTTPS endpoint)")
+    parser.add_argument("--baud", "-b", dest="baud", type=int, default=115200, help="Serial baud rate (default: 115200)")
+    parser.add_argument("--simulate", "--live-test", "--demo", dest="simulate", action="store_true", help="Run simulated telemetry")
+    parser.add_argument("--scan", dest="scan", action="store_true", help="List detected USB serial ports and exit")
+    parser.add_argument("--manual", nargs=2, type=float, metavar=("HR", "TEMP"), help="Inject a single manual telemetry reading")
+
+    args = parser.parse_args()
+
+    if args.url:
+        DEFAULT_URL = args.url
+
+    if args.scan:
+        try:
+            import serial.tools.list_ports
+            ports = list(serial.tools.list_ports.comports())
+            print("Detected COM Ports:")
+            for p in ports:
+                print(f"  - {p.device}: {p.description}")
+            if not ports:
+                print("  No USB COM ports currently detected.")
+        except ImportError:
+            print("pyserial is not installed.")
+        sys.exit(0)
+
+    if args.simulate:
         run_live_simulation()
-    elif len(sys.argv) > 1 and sys.argv[1] == "--manual":
-        hr = float(sys.argv[2]) if len(sys.argv) > 2 else 74.0
-        temp = float(sys.argv[3]) if len(sys.argv) > 3 else 30.5
-        post_to_backend(PRIMARY_USER_ID, hr, temp, -2.6, -1.9, 9.7, "NORMAL")
-    elif len(sys.argv) > 1:
-        run_serial_listener(sys.argv[1])
+    elif args.manual:
+        post_to_backend(PRIMARY_USER_ID, args.manual[0], args.manual[1], -2.6, -1.9, 9.7, "NORMAL", api_url=DEFAULT_URL)
     else:
-        # Default: Try to listen on detected COM port; if none, show options
-        port = auto_detect_com_port()
-        if port:
-            run_serial_listener(port)
+        target_port = args.port or args.positional_port or auto_detect_com_port()
+        if target_port:
+            run_serial_listener(target_port, baud=args.baud)
         else:
             print("No active COM port detected. Starting interactive options:")
-            print("1. To connect to a specific port: python scripts/wearable_serial_bridge.py COM3")
-            print("2. To run live simulation:       python scripts/wearable_serial_bridge.py --live-test")
-            print("3. To inject a manual reading:   python scripts/wearable_serial_bridge.py --manual 74 30.5")
+            print("1. To connect to a specific port: python scripts/wearable_serial_bridge.py --port COM3")
+            print("2. To stream to deployed cloud:   python scripts/wearable_serial_bridge.py --url https://<your-app>.onrender.com/api/v1/wearable-sync")
+            print("3. To run live simulation:       python scripts/wearable_serial_bridge.py --simulate")
+            print("4. To inject a manual reading:   python scripts/wearable_serial_bridge.py --manual 74 30.5")
             print("\nStarting live test stream now for demonstration...")
             run_live_simulation()

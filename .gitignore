@@ -11,6 +11,7 @@ Thumbs.db
 *.log
 backend/artifacts/*.joblib
 backend/artifacts/*.pth
+backend/artifacts/calibration_*.json
 backend/menstrual_health.db
 *.db
 backend/storage/uploads/
