@@ -1,0 +1,401 @@
+query_id,intent_class,query_text,split
+2405,sleep_insomnia,Can you explain ideal bedroom temperature for luteal sleep quality,test
+2357,sleep_insomnia,Can you explain ideal bedroom temperature for luteal sleep quality,val
+2762,hormone_phase_inquiry,I need advice: Why do I feel more energetic in mid-cycle?,train
+3697,injury_laxity_prevention,Question about injury_laxity_prevention: Does estrogen increase ankle ligament hypermobility?,train
+375,nutrition_fuel,Can you explain electrolyte balance tips for hot weather training,val
+3074,ovulation_fertility,Tell me: what is the typical cervical fluid during ovulation?,train
+1026,recovery_soreness,Tell me: how long do i need to recover before my next lift?,train
+3942,injury_laxity_prevention,I need advice: Why are ACL tears more common before ovulation?,test
+3020,ovulation_fertility,Tell me: signs of natural ovulation window in athlete biometrics,train
+1770,symptom_cramps,"Hi Selene, acupressure points for pelvic discomfort",train
+3444,ovulation_fertility,"Hi Selene, signs of natural ovulation window in athlete biometrics",test
+2450,sleep_insomnia,"Hi Selene, trouble falling asleep during the luteal phase",test
+330,nutrition_fuel,"Hi Selene, carbohydrate loading recommendations for luteal phase",train
+1794,symptom_cramps,"Hi Selene, acupressure points for pelvic discomfort",train
+2023,sleep_insomnia,Question about sleep_insomnia: Why do I wake up at 3am before my period?,train
+2212,sleep_insomnia,Tell me: evening routine for improved nocturnal hrv,train
+2050,sleep_insomnia,Tell me: trouble falling asleep during the luteal phase,train
+3496,ovulation_fertility,I need advice: How to identify the ovulatory phase from resting heart rate,test
+3328,ovulation_fertility,I need advice: How to identify the ovulatory phase from resting heart rate,train
+1246,recovery_soreness,"Hi Selene, active recovery protocols for low hrv morning",train
+2821,hormone_phase_inquiry,Can you explain which cycle phase am i in right now?,train
+1920,symptom_cramps,"Hi Selene, does heat therapy help uterine smooth muscle pain?",test
+510,training_load,I need advice: What intensity percentage is recommended for day 8?,train
+1799,symptom_cramps,Question about symptom_cramps: Gentle yoga poses for period pain relief,train
+1183,recovery_soreness,Can you explain magnesium bath soak for hamstring tightness,train
+3315,ovulation_fertility,Can you explain how many days after lh surge does egg release occur?,train
+3572,injury_laxity_prevention,"Hi Selene, how to protect joints when ligament laxity is elevated",train
+3755,injury_laxity_prevention,Can you explain glute medius activation drills before heavy squats,train
+680,training_load,"Hi Selene, is today a heavy barbell lifting day?",train
+245,nutrition_fuel,Question about nutrition_fuel: Healthy snacks to curb premenstrual sugar cravings,train
+3893,injury_laxity_prevention,Can you explain knee instability during lateral lunges,val
+583,training_load,Question about training_load: Should I do HIIT or steady state cardio this morning?,train
+1089,recovery_soreness,Question about recovery_soreness: My legs are exhausted 36 hours after squats,train
+3458,ovulation_fertility,Tell me: what is the typical cervical fluid during ovulation?,test
+3046,ovulation_fertility,I need advice: Fertile window duration and athletic performance peak,train
+3428,ovulation_fertility,Tell me: signs of natural ovulation window in athlete biometrics,test
+2231,sleep_insomnia,Can you explain why do i wake up at 3am before my period?,train
+471,nutrition_fuel,Can you explain electrolyte balance tips for hot weather training,test
+3248,ovulation_fertility,Tell me: how to identify the ovulatory phase from resting heart rate,train
+811,training_load,Question about training_load: Can I run a half marathon during my period?,train
+3918,injury_laxity_prevention,I need advice: Why are ACL tears more common before ovulation?,test
+2416,sleep_insomnia,Tell me: sleep tracking score dropped significantly last night,test
+2561,hormone_phase_inquiry,How does the follicular phase affect my energy? please,train
+2868,hormone_phase_inquiry,Tell me: current estimated cycle day and biological status,val
+957,training_load,Can I attempt a personal record deadlift today? please,test
+3489,ovulation_fertility,Can you explain is my temperature spike an indicator of ovulation?,test
+292,nutrition_fuel,I need advice: How many calories do I need during ovulation?,train
+1860,symptom_cramps,"Hi Selene, pelvic floor relaxation breathing exercises",val
+1159,recovery_soreness,Can you explain magnesium bath soak for hamstring tightness,train
+1181,recovery_soreness,Why is my body taking longer to bounce back this week? please,train
+949,training_load,Question about training_load: Can I attempt a personal record deadlift today?,test
+134,nutrition_fuel,Tell me: pre-run breakfast suggestions during menses,train
+1193,recovery_soreness,My legs are exhausted 36 hours after squats please,train
+1925,symptom_cramps,Question about symptom_cramps: Severe pelvic cramping and lower back tension,test
+2433,sleep_insomnia,Waking up repeatedly feeling hot at night please,test
+2824,hormone_phase_inquiry,"Hi Selene, what happens to hormones after ovulation?",train
+3516,injury_laxity_prevention,I need advice: How to protect joints when ligament laxity is elevated,train
+1674,symptom_cramps,"Hi Selene, acupressure points for pelvic discomfort",train
+11,nutrition_fuel,Question about nutrition_fuel: Best protein shake recipe post strength training,train
+642,training_load,I need advice: Recommended RPE for today's track intervals,train
+308,nutrition_fuel,Tell me: how many calories do i need during ovulation?,train
+2261,sleep_insomnia,Can you explain ideal bedroom temperature for luteal sleep quality,train
+712,training_load,Tell me: is today a heavy barbell lifting day?,train
+983,training_load,Can you explain should i do hiit or steady state cardio this morning?,test
+644,training_load,"Hi Selene, workout intensity target for my current cycle day",train
+333,nutrition_fuel,Can you explain healthy snacks to curb premenstrual sugar cravings,train
+2706,hormone_phase_inquiry,Tell me: why do i feel more energetic in mid-cycle?,train
+3502,injury_laxity_prevention,Why are ACL tears more common before ovulation?,train
+3863,injury_laxity_prevention,Can you explain joint laxity prevention exercises for female runners,val
+2563,hormone_phase_inquiry,Can you explain difference between follicular and luteal phases,train
+852,training_load,I need advice: Workout intensity target for my current cycle day,val
+407,nutrition_fuel,Question about nutrition_fuel: Electrolyte balance tips for hot weather training,test
+2498,sleep_insomnia,"Hi Selene, trouble falling asleep during the luteal phase",test
+247,nutrition_fuel,Electrolyte balance tips for hot weather training please,train
+2544,hormone_phase_inquiry,Tell me: what happens to hormones after ovulation?,train
+2330,sleep_insomnia,"Hi Selene, trouble falling asleep during the luteal phase",train
+3400,ovulation_fertility,I need advice: How to identify the ovulatory phase from resting heart rate,val
+1757,symptom_cramps,Question about symptom_cramps: Severe pelvic cramping and lower back tension,train
+3704,injury_laxity_prevention,"Hi Selene, dynamic warmup routines for patellar tendon stability",train
+1218,recovery_soreness,Tell me: how long do i need to recover before my next lift?,train
+1814,symptom_cramps,Tell me: natural remedies to relieve menstrual cramps,train
+1846,symptom_cramps,I need advice: Natural remedies to relieve menstrual cramps,train
+3171,ovulation_fertility,Can you explain how many days after lh surge does egg release occur?,train
+2141,sleep_insomnia,Can you explain ideal bedroom temperature for luteal sleep quality,train
+925,training_load,Question about training_load: Can I attempt a personal record deadlift today?,test
+3927,injury_laxity_prevention,Joint laxity prevention exercises for female runners please,test
+3747,injury_laxity_prevention,Glute medius activation drills before heavy squats please,train
+3364,ovulation_fertility,I need advice: Signs of natural ovulation window in athlete biometrics,val
+1705,symptom_cramps,How to train when experiencing menstrual abdominal cramps please,train
+2286,sleep_insomnia,I need advice: Natural sleep aids safe for female athletes,train
+486,nutrition_fuel,"Hi Selene, pre-run breakfast suggestions during menses",test
+3414,ovulation_fertility,"Hi Selene, fertile window duration and athletic performance peak",test
+349,nutrition_fuel,Healthy snacks to curb premenstrual sugar cravings please,train
+3636,injury_laxity_prevention,I need advice: How to protect joints when ligament laxity is elevated,train
+2306,sleep_insomnia,"Hi Selene, trouble falling asleep during the luteal phase",train
+612,training_load,I need advice: Workout intensity target for my current cycle day,train
+622,training_load,Tell me: what intensity percentage is recommended for day 8?,train
+220,nutrition_fuel,I need advice: How many calories do I need during ovulation?,train
+2812,hormone_phase_inquiry,"Hi Selene, current estimated cycle day and biological status",train
+2579,hormone_phase_inquiry,Difference between follicular and luteal phases please,train
+2364,sleep_insomnia,I need advice: Evening routine for improved nocturnal HRV,val
+304,nutrition_fuel,I need advice: Dietary fiber foods to reduce estrogen dominance,train
+2015,sleep_insomnia,Can you explain why do i wake up at 3am before my period?,train
+1642,symptom_cramps,I need advice: Acupressure points for pelvic discomfort,train
+268,nutrition_fuel,I need advice: How many calories do I need during ovulation?,train
+468,nutrition_fuel,"Hi Selene, how many calories do i need during ovulation?",test
+1957,symptom_cramps,Severe pelvic cramping and lower back tension please,test
+1035,recovery_soreness,Question about recovery_soreness: Is an ice bath or sauna better for luteal soreness?,train
+211,nutrition_fuel,Best protein shake recipe post strength training please,train
+756,training_load,I need advice: Workout intensity target for my current cycle day,train
+1396,recovery_soreness,"Hi Selene, delayed onset muscle soreness relief recommendations",val
+1805,symptom_cramps,Question about symptom_cramps: Severe pelvic cramping and lower back tension,train
+1961,symptom_cramps,Question about symptom_cramps: How to train when experiencing menstrual abdominal cramps,test
+1923,symptom_cramps,Can you explain ginger and turmeric protocol for menstrual spasms,test
+1165,recovery_soreness,Can you explain why is my body taking longer to bounce back this week?,train
+2352,sleep_insomnia,I need advice: Sleep tracking score dropped significantly last night,val
+51,nutrition_fuel,Can you explain best protein shake recipe post strength training,train
+421,nutrition_fuel,Healthy snacks to curb premenstrual sugar cravings please,test
+2980,hormone_phase_inquiry,"Hi Selene, current estimated cycle day and biological status",test
+2613,hormone_phase_inquiry,Question about hormone_phase_inquiry: Which cycle phase am I in right now?,train
+3230,ovulation_fertility,Tell me: fertile window duration and athletic performance peak,train
+2857,hormone_phase_inquiry,Can you explain how does the follicular phase affect my energy?,val
+1197,recovery_soreness,Question about recovery_soreness: Why is my body taking longer to bounce back this week?,train
+3498,ovulation_fertility,"Hi Selene, what is the typical cervical fluid during ovulation?",test
+224,nutrition_fuel,Tell me: dietary fiber foods to reduce estrogen dominance,train
+187,nutrition_fuel,Best protein shake recipe post strength training please,train
+1124,recovery_soreness,I need advice: Delayed onset muscle soreness relief recommendations,train
+519,training_load,Should I do HIIT or steady state cardio this morning? please,train
+3141,ovulation_fertility,Can you explain basal body temperature thermal shift confirmation,train
+2901,hormone_phase_inquiry,Question about hormone_phase_inquiry: Which cycle phase am I in right now?,test
+58,nutrition_fuel,I need advice: Carbohydrate loading recommendations for luteal phase,train
+1239,recovery_soreness,Question about recovery_soreness: Magnesium bath soak for hamstring tightness,train
+3423,ovulation_fertility,Can you explain does high intensity exercise delay ovulation timing?,test
+1479,recovery_soreness,Question about recovery_soreness: Magnesium bath soak for hamstring tightness,test
+932,training_load,"Hi Selene, workout intensity target for my current cycle day",test
+1214,recovery_soreness,I need advice: Active recovery protocols for low HRV morning,train
+796,training_load,Tell me: workout intensity target for my current cycle day,train
+412,nutrition_fuel,I need advice: How many calories do I need during ovulation?,test
+1160,recovery_soreness,I need advice: Recommended rest hours after heavy training session,train
+2445,sleep_insomnia,Ideal bedroom temperature for luteal sleep quality please,test
+2149,sleep_insomnia,Question about sleep_insomnia: Ideal bedroom temperature for luteal sleep quality,train
+2415,sleep_insomnia,Why do I wake up at 3am before my period? please,test
+1133,recovery_soreness,Why is my body taking longer to bounce back this week? please,train
+1984,symptom_cramps,I need advice: Does heat therapy help uterine smooth muscle pain?,test
+887,training_load,Can you explain should i do hiit or steady state cardio this morning?,val
+3649,injury_laxity_prevention,Question about injury_laxity_prevention: Does estrogen increase ankle ligament hypermobility?,train
+759,training_load,Should I do HIIT or steady state cardio this morning? please,train
+2827,hormone_phase_inquiry,Can you explain difference between follicular and luteal phases,train
+2195,sleep_insomnia,Can you explain how does progesterone affect deep rem sleep?,train
+490,nutrition_fuel,I need advice: Carbohydrate loading recommendations for luteal phase,test
+3867,injury_laxity_prevention,Glute medius activation drills before heavy squats please,val
+789,training_load,Can I attempt a personal record deadlift today? please,train
+495,nutrition_fuel,Can you explain electrolyte balance tips for hot weather training,test
+945,training_load,How heavy should I squat in the follicular phase? please,test
+3812,injury_laxity_prevention,"Hi Selene, how to protect joints when ligament laxity is elevated",train
+1256,recovery_soreness,I need advice: Recommended rest hours after heavy training session,train
+1110,recovery_soreness,Tell me: active recovery protocols for low hrv morning,train
+3793,injury_laxity_prevention,Question about injury_laxity_prevention: Does estrogen increase ankle ligament hypermobility?,train
+2879,hormone_phase_inquiry,When does estrogen peak during my cycle? please,val
+1442,recovery_soreness,I need advice: How long do I need to recover before my next lift?,test
+1355,recovery_soreness,Is an ice bath or sauna better for luteal soreness? please,val
+3633,injury_laxity_prevention,Does estrogen increase ankle ligament hypermobility? please,train
+1743,symptom_cramps,Can you explain gentle yoga poses for period pain relief,train
+3943,injury_laxity_prevention,Question about injury_laxity_prevention: Joint laxity prevention exercises for female runners,test
+2175,sleep_insomnia,Why do I wake up at 3am before my period? please,train
+2268,sleep_insomnia,I need advice: Evening routine for improved nocturnal HRV,train
+3295,ovulation_fertility,Does high intensity exercise delay ovulation timing? please,train
+1512,symptom_cramps,"Hi Selene, does heat therapy help uterine smooth muscle pain?",train
+2383,sleep_insomnia,Question about sleep_insomnia: Why do I wake up at 3am before my period?,val
+3418,ovulation_fertility,I need advice: What is the typical cervical fluid during ovulation?,test
+1255,recovery_soreness,Can you explain magnesium bath soak for hamstring tightness,train
+997,training_load,Question about training_load: Can I attempt a personal record deadlift today?,test
+2834,hormone_phase_inquiry,I need advice: Why do I feel more energetic in mid-cycle?,train
+3147,ovulation_fertility,Can you explain how many days after lh surge does egg release occur?,train
+908,training_load,"Hi Selene, workout intensity target for my current cycle day",test
+1206,recovery_soreness,Tell me: active recovery protocols for low hrv morning,train
+382,nutrition_fuel,I need advice: Pre-run breakfast suggestions during menses,val
+71,nutrition_fuel,Question about nutrition_fuel: Electrolyte balance tips for hot weather training,train
+1836,symptom_cramps,"Hi Selene, pelvic floor relaxation breathing exercises",train
+2011,sleep_insomnia,Question about sleep_insomnia: How does progesterone affect deep REM sleep?,train
+2916,hormone_phase_inquiry,Tell me: current estimated cycle day and biological status,test
+2646,hormone_phase_inquiry,Tell me: explain the four phases of the menstrual cycle,train
+1951,symptom_cramps,Gentle yoga poses for period pain relief please,test
+3117,ovulation_fertility,Can you explain basal body temperature thermal shift confirmation,train
+985,training_load,Question about training_load: How heavy should I squat in the follicular phase?,test
+2275,sleep_insomnia,Question about sleep_insomnia: How does progesterone affect deep REM sleep?,train
+3485,ovulation_fertility,Question about ovulation_fertility: Basal body temperature thermal shift confirmation,test
+3434,ovulation_fertility,Tell me: what is the typical cervical fluid during ovulation?,test
+2950,hormone_phase_inquiry,"Hi Selene, explain the four phases of the menstrual cycle",test
+989,training_load,Can you explain can i attempt a personal record deadlift today?,test
+3748,injury_laxity_prevention,Tell me: how to protect joints when ligament laxity is elevated,train
+783,training_load,Should I do HIIT or steady state cardio this morning? please,train
+2117,sleep_insomnia,Can you explain ideal bedroom temperature for luteal sleep quality,train
+42,nutrition_fuel,"Hi Selene, carbohydrate loading recommendations for luteal phase",train
+3601,injury_laxity_prevention,Question about injury_laxity_prevention: Does estrogen increase ankle ligament hypermobility?,train
+1132,recovery_soreness,"Hi Selene, delayed onset muscle soreness relief recommendations",train
+3410,ovulation_fertility,Tell me: what is the typical cervical fluid during ovulation?,test
+2442,sleep_insomnia,I need advice: Trouble falling asleep during the luteal phase,test
+1146,recovery_soreness,Tell me: how long do i need to recover before my next lift?,train
+1395,recovery_soreness,Question about recovery_soreness: Is an ice bath or sauna better for luteal soreness?,val
+1059,recovery_soreness,Question about recovery_soreness: Is an ice bath or sauna better for luteal soreness?,train
+1454,recovery_soreness,I need advice: Active recovery protocols for low HRV morning,test
+869,training_load,Can you explain can i attempt a personal record deadlift today?,val
+1998,symptom_cramps,"Hi Selene, natural remedies to relieve menstrual cramps",test
+3129,ovulation_fertility,Can you explain is my temperature spike an indicator of ovulation?,train
+1332,recovery_soreness,Tell me: delayed onset muscle soreness relief recommendations,train
+3259,ovulation_fertility,How many days after LH surge does egg release occur? please,train
+118,nutrition_fuel,I need advice: Pre-run breakfast suggestions during menses,train
+1378,recovery_soreness,"Hi Selene, how long do i need to recover before my next lift?",val
+3119,ovulation_fertility,Question about ovulation_fertility: Does high intensity exercise delay ovulation timing?,train
+2737,hormone_phase_inquiry,Can you explain how does the follicular phase affect my energy?,train
+2500,sleep_insomnia,Tell me: evening routine for improved nocturnal hrv,test
+2335,sleep_insomnia,Question about sleep_insomnia: Why do I wake up at 3am before my period?,train
+3236,ovulation_fertility,Tell me: signs of natural ovulation window in athlete biometrics,train
+999,training_load,Should I do HIIT or steady state cardio this morning? please,test
+1847,symptom_cramps,Question about symptom_cramps: Gentle yoga poses for period pain relief,train
+1143,recovery_soreness,Question about recovery_soreness: Magnesium bath soak for hamstring tightness,train
+355,nutrition_fuel,Best protein shake recipe post strength training please,val
+1006,recovery_soreness,Active recovery protocols for low HRV morning,train
+1321,recovery_soreness,Can you explain my legs are exhausted 36 hours after squats,train
+1100,recovery_soreness,I need advice: Delayed onset muscle soreness relief recommendations,train
+2427,sleep_insomnia,How does progesterone affect deep REM sleep? please,test
+2995,hormone_phase_inquiry,Can you explain difference between follicular and luteal phases,test
+1785,symptom_cramps,Can you explain how to train when experiencing menstrual abdominal cramps,train
+3088,ovulation_fertility,I need advice: How to identify the ovulatory phase from resting heart rate,train
+1981,symptom_cramps,Severe pelvic cramping and lower back tension please,test
+3163,ovulation_fertility,How many days after LH surge does egg release occur? please,train
+2523,hormone_phase_inquiry,Question about hormone_phase_inquiry: Difference between follicular and luteal phases,train
+1107,recovery_soreness,Question about recovery_soreness: Is an ice bath or sauna better for luteal soreness?,train
+2665,hormone_phase_inquiry,Can you explain how does the follicular phase affect my energy?,train
+2138,sleep_insomnia,"Hi Selene, trouble falling asleep during the luteal phase",train
+3006,ovulation_fertility,Fertile window duration and athletic performance peak,train
+722,training_load,"Hi Selene, recommended rpe for today's track intervals",train
+1784,symptom_cramps,Tell me: does heat therapy help uterine smooth muscle pain?,train
+3773,injury_laxity_prevention,Can you explain knee instability during lateral lunges,train
+2898,hormone_phase_inquiry,Tell me: why do i feel more energetic in mid-cycle?,val
+1884,symptom_cramps,"Hi Selene, pelvic floor relaxation breathing exercises",val
+3906,injury_laxity_prevention,I need advice: Safe cutting and pivoting mechanics for female athletes,test
+1484,recovery_soreness,I need advice: Delayed onset muscle soreness relief recommendations,test
+1776,symptom_cramps,"Hi Selene, does heat therapy help uterine smooth muscle pain?",train
+433,nutrition_fuel,What should I eat before my workout today? please,test
+2008,sleep_insomnia,Sleep tracking score dropped significantly last night,train
+3873,injury_laxity_prevention,Does estrogen increase ankle ligament hypermobility? please,val
+52,nutrition_fuel,I need advice: How many calories do I need during ovulation?,train
+1398,recovery_soreness,Tell me: active recovery protocols for low hrv morning,val
+2653,hormone_phase_inquiry,Can you explain which cycle phase am i in right now?,train
+3827,injury_laxity_prevention,Can you explain glute medius activation drills before heavy squats,train
+283,nutrition_fuel,Best protein shake recipe post strength training please,train
+1518,symptom_cramps,"Hi Selene, natural remedies to relieve menstrual cramps",train
+2710,hormone_phase_inquiry,"Hi Selene, explain the four phases of the menstrual cycle",train
+3839,injury_laxity_prevention,Can you explain joint laxity prevention exercises for female runners,train
+2183,sleep_insomnia,Can you explain why do i wake up at 3am before my period?,train
+1423,recovery_soreness,Can you explain magnesium bath soak for hamstring tightness,test
+169,nutrition_fuel,What should I eat before my workout today? please,train
+2319,sleep_insomnia,Why do I wake up at 3am before my period? please,train
+3713,injury_laxity_prevention,Can you explain does estrogen increase ankle ligament hypermobility?,train
+2460,sleep_insomnia,I need advice: Evening routine for improved nocturnal HRV,test
+2803,hormone_phase_inquiry,Can you explain difference between follicular and luteal phases,train
+1236,recovery_soreness,Tell me: delayed onset muscle soreness relief recommendations,train
+3327,ovulation_fertility,Can you explain does high intensity exercise delay ovulation timing?,train
+418,nutrition_fuel,I need advice: Carbohydrate loading recommendations for luteal phase,test
+995,training_load,Can you explain can i run a half marathon during my period?,test
+2570,hormone_phase_inquiry,I need advice: Why do I feel more energetic in mid-cycle?,train
+2829,hormone_phase_inquiry,Question about hormone_phase_inquiry: Which cycle phase am I in right now?,train
+2426,sleep_insomnia,"Hi Selene, trouble falling asleep during the luteal phase",test
+312,nutrition_fuel,"Hi Selene, dietary fiber foods to reduce estrogen dominance",train
+813,training_load,Can I attempt a personal record deadlift today? please,train
+2929,hormone_phase_inquiry,Can you explain how does the follicular phase affect my energy?,test
+1625,symptom_cramps,Question about symptom_cramps: How to train when experiencing menstrual abdominal cramps,train
+1538,symptom_cramps,Tell me: acupressure points for pelvic discomfort,train
+3319,ovulation_fertility,Does high intensity exercise delay ovulation timing? please,train
+3172,ovulation_fertility,I need advice: Signs of natural ovulation window in athlete biometrics,train
+1278,recovery_soreness,Tell me: active recovery protocols for low hrv morning,train
+106,nutrition_fuel,I need advice: Carbohydrate loading recommendations for luteal phase,train
+2371,sleep_insomnia,Question about sleep_insomnia: How does progesterone affect deep REM sleep?,val
+3409,ovulation_fertility,Is my temperature spike an indicator of ovulation? please,test
+1275,recovery_soreness,Question about recovery_soreness: Is an ice bath or sauna better for luteal soreness?,train
+671,training_load,Can you explain should i do hiit or steady state cardio this morning?,train
+3806,injury_laxity_prevention,"Hi Selene, why are acl tears more common before ovulation?",train
+3262,ovulation_fertility,I need advice: Fertile window duration and athletic performance peak,train
+3790,injury_laxity_prevention,Tell me: why are acl tears more common before ovulation?,train
+2488,sleep_insomnia,Tell me: sleep tracking score dropped significantly last night,test
+2482,sleep_insomnia,Tell me: trouble falling asleep during the luteal phase,test
+688,training_load,Tell me: is today a heavy barbell lifting day?,train
+1511,symptom_cramps,Question about symptom_cramps: Gentle yoga poses for period pain relief,train
+1050,recovery_soreness,Tell me: how long do i need to recover before my next lift?,train
+2866,hormone_phase_inquiry,"Hi Selene, why do i feel more energetic in mid-cycle?",val
+3960,injury_laxity_prevention,I need advice: Dynamic warmup routines for patellar tendon stability,test
+893,training_load,Can you explain can i attempt a personal record deadlift today?,val
+2311,sleep_insomnia,Question about sleep_insomnia: Why do I wake up at 3am before my period?,train
+469,nutrition_fuel,Healthy snacks to curb premenstrual sugar cravings please,test
+2743,hormone_phase_inquiry,Can you explain when does estrogen peak during my cycle?,train
+1940,symptom_cramps,Tell me: pelvic floor relaxation breathing exercises,test
+518,training_load,"Hi Selene, what intensity percentage is recommended for day 8?",train
+3547,injury_laxity_prevention,Question about injury_laxity_prevention: Glute medius activation drills before heavy squats,train
+625,training_load,Question about training_load: How heavy should I squat in the follicular phase?,train
+3534,injury_laxity_prevention,I need advice: Why are ACL tears more common before ovulation?,train
+84,nutrition_fuel,"Hi Selene, how many calories do i need during ovulation?",train
+817,training_load,Question about training_load: How heavy should I squat in the follicular phase?,train
+3608,injury_laxity_prevention,"Hi Selene, dynamic warmup routines for patellar tendon stability",train
+128,nutrition_fuel,Tell me: dietary fiber foods to reduce estrogen dominance,train
+3090,ovulation_fertility,"Hi Selene, what is the typical cervical fluid during ovulation?",train
+165,nutrition_fuel,Can you explain healthy snacks to curb premenstrual sugar cravings,train
+2670,hormone_phase_inquiry,Tell me: explain the four phases of the menstrual cycle,train
+3524,injury_laxity_prevention,"Hi Selene, how to protect joints when ligament laxity is elevated",train
+2663,hormone_phase_inquiry,When does estrogen peak during my cycle? please,train
+919,training_load,Question about training_load: Should I do HIIT or steady state cardio this morning?,test
+1434,recovery_soreness,Tell me: how long do i need to recover before my next lift?,test
+214,nutrition_fuel,I need advice: Pre-run breakfast suggestions during menses,train
+3769,injury_laxity_prevention,Question about injury_laxity_prevention: Does estrogen increase ankle ligament hypermobility?,train
+3069,ovulation_fertility,Can you explain basal body temperature thermal shift confirmation,train
+3761,injury_laxity_prevention,Can you explain does estrogen increase ankle ligament hypermobility?,train
+1927,symptom_cramps,Gentle yoga poses for period pain relief please,test
+3559,injury_laxity_prevention,Question about injury_laxity_prevention: Joint laxity prevention exercises for female runners,train
+1034,recovery_soreness,I need advice: How long do I need to recover before my next lift?,train
+1727,symptom_cramps,Question about symptom_cramps: Gentle yoga poses for period pain relief,train
+3081,ovulation_fertility,Can you explain is my temperature spike an indicator of ovulation?,train
+3965,injury_laxity_prevention,Can you explain knee instability during lateral lunges,test
+3126,ovulation_fertility,"Hi Selene, fertile window duration and athletic performance peak",train
+3118,ovulation_fertility,I need advice: Fertile window duration and athletic performance peak,train
+1383,recovery_soreness,Question about recovery_soreness: Magnesium bath soak for hamstring tightness,val
+1339,recovery_soreness,Can you explain is an ice bath or sauna better for luteal soreness?,train
+1863,symptom_cramps,Can you explain gentle yoga poses for period pain relief,val
+867,training_load,Can I run a half marathon during my period? please,val
+1341,recovery_soreness,Question about recovery_soreness: Why is my body taking longer to bounce back this week?,train
+3320,ovulation_fertility,Tell me: how to identify the ovulatory phase from resting heart rate,train
+1066,recovery_soreness,"Hi Selene, how long do i need to recover before my next lift?",train
+3242,ovulation_fertility,Tell me: what is the typical cervical fluid during ovulation?,train
+745,training_load,Question about training_load: How heavy should I squat in the follicular phase?,train
+1892,symptom_cramps,Tell me: pelvic floor relaxation breathing exercises,val
+556,training_load,Tell me: workout intensity target for my current cycle day,train
+1756,symptom_cramps,I need advice: Pelvic floor relaxation breathing exercises,train
+2633,hormone_phase_inquiry,How does the follicular phase affect my energy? please,train
+344,nutrition_fuel,Tell me: dietary fiber foods to reduce estrogen dominance,train
+112,nutrition_fuel,I need advice: Dietary fiber foods to reduce estrogen dominance,train
+2716,hormone_phase_inquiry,"Hi Selene, current estimated cycle day and biological status",train
+2312,sleep_insomnia,"Hi Selene, sleep tracking score dropped significantly last night",train
+2425,sleep_insomnia,Question about sleep_insomnia: Waking up repeatedly feeling hot at night,test
+1614,symptom_cramps,"Hi Selene, natural remedies to relieve menstrual cramps",train
+111,nutrition_fuel,Can you explain electrolyte balance tips for hot weather training,train
+3889,injury_laxity_prevention,Question about injury_laxity_prevention: Does estrogen increase ankle ligament hypermobility?,val
+2549,hormone_phase_inquiry,Which cycle phase am I in right now? please,train
+3449,ovulation_fertility,Question about ovulation_fertility: Is my temperature spike an indicator of ovulation?,test
+1915,symptom_cramps,Ginger and turmeric protocol for menstrual spasms please,test
+3735,injury_laxity_prevention,Joint laxity prevention exercises for female runners please,train
+2967,hormone_phase_inquiry,Question about hormone_phase_inquiry: When does estrogen peak during my cycle?,test
+1657,symptom_cramps,How to train when experiencing menstrual abdominal cramps please,train
+2782,hormone_phase_inquiry,"Hi Selene, explain the four phases of the menstrual cycle",train
+2740,hormone_phase_inquiry,"Hi Selene, current estimated cycle day and biological status",train
+1377,recovery_soreness,Question about recovery_soreness: My legs are exhausted 36 hours after squats,val
+1593,symptom_cramps,Can you explain how to train when experiencing menstrual abdominal cramps,train
+119,nutrition_fuel,Question about nutrition_fuel: Electrolyte balance tips for hot weather training,train
+3620,injury_laxity_prevention,"Hi Selene, how to protect joints when ligament laxity is elevated",train
+1786,symptom_cramps,I need advice: Acupressure points for pelvic discomfort,train
+1118,recovery_soreness,I need advice: Active recovery protocols for low HRV morning,train
+3834,injury_laxity_prevention,I need advice: Safe cutting and pivoting mechanics for female athletes,train
+2000,symptom_cramps,Tell me: does heat therapy help uterine smooth muscle pain?,test
+904,training_load,Tell me: is today a heavy barbell lifting day?,test
+2471,sleep_insomnia,Can you explain why do i wake up at 3am before my period?,test
+2237,sleep_insomnia,Can you explain ideal bedroom temperature for luteal sleep quality,train
+3010,ovulation_fertility,I need advice: What is the typical cervical fluid during ovulation?,train
+3062,ovulation_fertility,Tell me: fertile window duration and athletic performance peak,train
+2205,sleep_insomnia,Ideal bedroom temperature for luteal sleep quality please,train
+1717,symptom_cramps,Severe pelvic cramping and lower back tension please,train
+1598,symptom_cramps,Tell me: natural remedies to relieve menstrual cramps,train
+3804,injury_laxity_prevention,I need advice: How to protect joints when ligament laxity is elevated,train
+1224,recovery_soreness,Tell me: recommended rest hours after heavy training session,train
+1441,recovery_soreness,Can you explain my legs are exhausted 36 hours after squats,test
+25,nutrition_fuel,What should I eat before my workout today? please,train
+1954,symptom_cramps,I need advice: Acupressure points for pelvic discomfort,test
+1559,symptom_cramps,Question about symptom_cramps: Gentle yoga poses for period pain relief,train
+2359,sleep_insomnia,Question about sleep_insomnia: Why do I wake up at 3am before my period?,val
+3136,ovulation_fertility,I need advice: How to identify the ovulatory phase from resting heart rate,train
+81,nutrition_fuel,Can you explain what should i eat before my workout today?,train
+2849,hormone_phase_inquiry,How does the follicular phase affect my energy? please,train
+3584,injury_laxity_prevention,"Hi Selene, dynamic warmup routines for patellar tendon stability",train
+3154,ovulation_fertility,I need advice: What is the typical cervical fluid during ovulation?,train
+1596,symptom_cramps,"Hi Selene, pelvic floor relaxation breathing exercises",train
+1721,symptom_cramps,Question about symptom_cramps: How to train when experiencing menstrual abdominal cramps,train
+848,training_load,"Hi Selene, is today a heavy barbell lifting day?",train
+256,nutrition_fuel,I need advice: Dietary fiber foods to reduce estrogen dominance,train
+1704,symptom_cramps,"Hi Selene, does heat therapy help uterine smooth muscle pain?",train
+1909,symptom_cramps,Severe pelvic cramping and lower back tension please,test
+2223,sleep_insomnia,Why do I wake up at 3am before my period? please,train
+1356,recovery_soreness,Tell me: delayed onset muscle soreness relief recommendations,val
+1670,symptom_cramps,Tell me: natural remedies to relieve menstrual cramps,train
+1700,symptom_cramps,Tell me: pelvic floor relaxation breathing exercises,train
+264,nutrition_fuel,"Hi Selene, dietary fiber foods to reduce estrogen dominance",train
+877,training_load,Question about training_load: Can I attempt a personal record deadlift today?,val
+2894,hormone_phase_inquiry,I need advice: Explain the four phases of the menstrual cycle,val
+626,training_load,"Hi Selene, recommended rpe for today's track intervals",train
+2843,hormone_phase_inquiry,Difference between follicular and luteal phases please,train
+1569,symptom_cramps,Can you explain how to train when experiencing menstrual abdominal cramps,train
+948,training_load,I need advice: Workout intensity target for my current cycle day,test
+618,training_load,I need advice: Recommended RPE for today's track intervals,train
+3833,injury_laxity_prevention,Can you explain does estrogen increase ankle ligament hypermobility?,train
+331,nutrition_fuel,Best protein shake recipe post strength training please,train
+2213,sleep_insomnia,Can you explain ideal bedroom temperature for luteal sleep quality,train
+1310,recovery_soreness,I need advice: Active recovery protocols for low HRV morning,train
+1376,recovery_soreness,I need advice: Recommended rest hours after heavy training session,val
